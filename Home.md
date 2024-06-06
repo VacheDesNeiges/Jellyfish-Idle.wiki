@@ -8,5 +8,7 @@ This is a work-in-progress Jellyfish themed incremental game. It's name is still
 
 [Garden](https://github.com/VacheDesNeiges/Jellyfish-Idle/wiki/Garden)
 
-### Ressources
+_____________________
+
+## Ressources
 [Ressources](https://github.com/VacheDesNeiges/Jellyfish-Idle/wiki/Ressources)
