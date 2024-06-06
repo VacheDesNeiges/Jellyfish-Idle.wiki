@@ -17,3 +17,5 @@ Manufactured ressources do not have a cap and are produced by converting raw res
 ___________________________________________
 ## Rare Ressources
 Rare ressources do not have a cap and are obtained through various means. They are often required to unlock new things.
+
+* Pearls
