@@ -2,7 +2,7 @@ Welcome to the Jellyfish-Idle wiki!
 
 This is a work-in-progress Jellyfish themed incremental game. It's name is still subject to change.
 
-## Game systems : 
+## Game systems
 
 [Buildings](https://github.com/VacheDesNeiges/Jellyfish-Idle/wiki/Buildings)
 
