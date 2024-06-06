@@ -5,4 +5,5 @@ This is a work-in-progress Jellyfish themed incremental game. It's name is still
 ## Game systems : 
 
 [Buildings](https://github.com/VacheDesNeiges/Jellyfish-Idle/wiki/Buildings)
+
 [Garden] (https://github.com/VacheDesNeiges/Jellyfish-Idle/wiki/Garden)
