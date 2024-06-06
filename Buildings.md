@@ -7,7 +7,7 @@ ______________
 |Cost multiplier|2|
 |Unlock Condition|Have 5 sand|
 
-
+______________
 |Glass Nest||
 |---|---|
 |Effect|Increases the jellyfish cap by 2 per level|
@@ -15,6 +15,7 @@ ______________
 |Cost multiplier|2.5|
 |Unlock Condition|Glass unlocked|
 
+________________
 |Building Name||
 |---|---|
 |Effect||
