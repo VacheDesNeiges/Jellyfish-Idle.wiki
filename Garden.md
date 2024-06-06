@@ -15,7 +15,7 @@ _______________
 |Effect|Produces 1 Pearl|
 |Base Cost|30 food<br>10 Sand|
 |Base Required Time|300 seconds|
-
+|Unlock Condition||
 _______________
 |Culture Name||
 |---|---|
