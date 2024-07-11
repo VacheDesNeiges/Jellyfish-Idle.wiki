@@ -1,6 +1,7 @@
 ## Raw Ressources
 Raw ressources are required for most actions.
 
+* Food
 * Sand
 * Plankton
 * Stone

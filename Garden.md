@@ -2,24 +2,32 @@ The garden is one of the systems of the game
 
 
 _______________
-|Plankton||
-|---|---|
-|Effect|Produces 10 food|
-|Base cost|Nothing|
-|Base Required Time|60 seconds|
-|Unlock Condition|Craft 1 fields|
+| Plankton           |                  |
+| ------------------ | ---------------- |
+| Effect             | Produces 10 food |
+| Base cost          | Nothing          |
+| Base Required Time | 60 seconds       |
+| Unlock Condition   | Craft 1 fields   |
 
 _______________
-|Oysters||
-|---|---|
-|Effect|Produces 1 Pearl|
-|Base Cost|30 food<br>10 Sand|
-|Base Required Time|300 seconds|
-|Unlock Condition||
+| Sand Worm          |               |
+| ------------------ | ------------- |
+| Effect             | Produces Sand |
+| Base Cost          | Cost Food     |
+| Base Required Time |               |
+| Unlock Condition   |               |
+
 _______________
-|Culture Name||
-|---|---|
-|Effect||
-|Base Cost||
-|Base Required Time||
-|Unlock Condition||
+| Oysters            |                    |
+| ------------------ | ------------------ |
+| Effect             | Produces 1 Pearl   |
+| Base Cost          | 30 food<br>10 Sand |
+| Base Required Time | 300 seconds        |
+| Unlock Condition   |                    |
+_______________
+| Culture Name       |     |
+| ------------------ | --- |
+| Effect             |     |
+| Base Cost          |     |
+| Base Required Time |     |
+| Unlock Condition   |     |
