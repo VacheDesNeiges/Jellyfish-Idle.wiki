@@ -12,3 +12,6 @@ _____________________
 
 ## Ressources
 [Ressources](https://github.com/VacheDesNeiges/Jellyfish-Idle/wiki/Ressources)
+
+## Upgrades
+[Upgrades](https://github.com/VacheDesNeiges/Jellyfish-Idle/wiki/Upgrades)

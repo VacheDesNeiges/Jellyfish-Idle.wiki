@@ -20,10 +20,26 @@ _______________
 _______________
 | Oysters            |                    |
 | ------------------ | ------------------ |
-| Effect             | Produces 1 Pearl   |
+| Effect             | Produces  Pearls   |
 | Base Cost          | 30 food<br>10 Sand |
 | Base Required Time | 300 seconds        |
 | Unlock Condition   |                    |
+
+_______________
+| Gloom Kelp         |                      |
+| ------------------ | -------------------- |
+| Effect             | Produces Gloom Kelp  |
+| Base Cost          | Nutrient-Rich Soil ? |
+| Base Required Time |                      |
+| Unlock Condition   |                      |
+
+_______________
+| Friendly Squids    |               |
+| ------------------ | ------------- |
+| Effect             | Produces Ink  |
+| Base Cost          | Cost Plankton |
+| Base Required Time |               |
+| Unlock Condition   |               |
 _______________
 | Culture Name       |     |
 | ------------------ | --- |

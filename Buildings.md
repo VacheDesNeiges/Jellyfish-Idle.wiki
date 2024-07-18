@@ -37,6 +37,7 @@ ________________
 | Glass Tower      |                                            |
 | ---------------- | ------------------------------------------ |
 | Effect           | Increases Insight Storage by 150 per level |
+| Improvements     | Increases Insight Production               |
 | Base cost        | 30 Glass, 3 Stone Slab                     |
 | Cost multiplier  | 1.3                                        |
 | Unlock Condition |                                            |
@@ -49,6 +50,33 @@ ________________
 | Base cost        | 3 Stone Slab                                                                                               |
 | Cost multiplier  | 1.2                                                                                                        |
 | Unlock Condition | Stone Slabs Unlocked                                                                                       |
+
+
+________________
+| Solar Lens Furnace |                                    |
+| ------------------ | ---------------------------------- |
+| Effect             | Produces glass at the cost of sand |
+| Base cost          |                                    |
+| Cost multiplier    |                                    |
+| Unlock Condition   |                                    |
+
+
+________________
+| Ocean Vault      |                               |
+| ---------------- | ----------------------------- |
+| Effect           | Increases storage             |
+| Base cost        | Stone Slabs <br> Glass Panels |
+| Cost multiplier  |                               |
+| Unlock Condition |                               |
+
+
+________________
+| Glassblower's Atelier |                                                |
+| --------------------- | ---------------------------------------------- |
+| Effect                | Increases production of glass from all sources |
+| Base cost             | StoneSlabs <br> Glass                          |
+| Cost multiplier       |                                                |
+| Unlock Condition      |                                                |
 
 
 

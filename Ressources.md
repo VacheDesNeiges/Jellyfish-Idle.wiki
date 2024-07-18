@@ -6,7 +6,9 @@ Raw ressources are required for most actions.
 * Plankton
 * Stone
 * Glass
-
+* Pearl
+* Squid Ink
+* Gloom Kelp
 ___________________________________________
 ## Manufactured Ressources
 Manufactured ressources do not have a cap and are produced by converting raw ressources or other manufactured ressources in the crafting system.
@@ -14,9 +16,11 @@ Manufactured ressources do not have a cap and are produced by converting raw res
 * Stone Slab
 * Glass Pane
 * Knowledge Tablet
+* Glass Vial
+* Gloom Oil Vial
 
 ___________________________________________
 ## Rare Ressources
 Rare ressources do not have a cap and are obtained through various means. They are often required to unlock new things.
 
-* Pearls
+* Infused Pearl
